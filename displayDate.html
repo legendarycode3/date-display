@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> DATE DISPLAY PROJECT</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <div>
+        <p class="js-display cs-Date"> </p>
+
+        <div class="js-MonthAfter cs-Date"> </div>
+
+        <p class="js-MonthBefore cs-Date"> </p>
+
+        <p class="js-DayOfWeek cs-Date"> </p>
+
+        <button class="cs-btn js-button" onclick="
+            dateDisplay();
+        "> 
+            CLICK TO DISPLAY DATES  
+        </button>
+    </div>
+
+
+
+    <div>
+         <p class="js-weekend"> </p>
+
+        <button class="cs-btn" onclick="
+            isWeekend('dddd');
+            // isWeekend();
+        ">
+            IS WEEKEND
+        </button>
+    </div>
+    
+    
+
+    <script src="https://unpkg.com/dayjs@1.11.10/dayjs.min.js"> </script>
+     <!-- <script src="https://cdn.jsdelivr.net/npm/dayjs@1/dayjs.min.js"></script> -->
+
+    <script src="script/day.js"> </script>
+
+</body>
+</html>
